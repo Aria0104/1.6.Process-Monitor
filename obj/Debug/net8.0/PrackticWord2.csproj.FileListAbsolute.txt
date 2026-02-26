@@ -1,0 +1,14 @@
+C:\Users\Lenovo\source\repos\PrackticWord2\PrackticWord2\bin\Debug\net8.0\PrackticWord2.exe
+C:\Users\Lenovo\source\repos\PrackticWord2\PrackticWord2\bin\Debug\net8.0\PrackticWord2.deps.json
+C:\Users\Lenovo\source\repos\PrackticWord2\PrackticWord2\bin\Debug\net8.0\PrackticWord2.runtimeconfig.json
+C:\Users\Lenovo\source\repos\PrackticWord2\PrackticWord2\bin\Debug\net8.0\PrackticWord2.dll
+C:\Users\Lenovo\source\repos\PrackticWord2\PrackticWord2\bin\Debug\net8.0\PrackticWord2.pdb
+C:\Users\Lenovo\source\repos\PrackticWord2\PrackticWord2\obj\Debug\net8.0\PrackticWord2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\source\repos\PrackticWord2\PrackticWord2\obj\Debug\net8.0\PrackticWord2.AssemblyInfoInputs.cache
+C:\Users\Lenovo\source\repos\PrackticWord2\PrackticWord2\obj\Debug\net8.0\PrackticWord2.AssemblyInfo.cs
+C:\Users\Lenovo\source\repos\PrackticWord2\PrackticWord2\obj\Debug\net8.0\PrackticWord2.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\source\repos\PrackticWord2\PrackticWord2\obj\Debug\net8.0\PrackticWord2.dll
+C:\Users\Lenovo\source\repos\PrackticWord2\PrackticWord2\obj\Debug\net8.0\refint\PrackticWord2.dll
+C:\Users\Lenovo\source\repos\PrackticWord2\PrackticWord2\obj\Debug\net8.0\PrackticWord2.pdb
+C:\Users\Lenovo\source\repos\PrackticWord2\PrackticWord2\obj\Debug\net8.0\PrackticWord2.genruntimeconfig.cache
+C:\Users\Lenovo\source\repos\PrackticWord2\PrackticWord2\obj\Debug\net8.0\ref\PrackticWord2.dll
