@@ -41,9 +41,7 @@ class SimpleProcessManager
                 case 4:
                     ShowInfo();
                     break;      
-                   /* case 5:
-                    ShowOutput();
-                        break;*/
+                   
 
                 case 0:
                     return;
@@ -77,7 +75,7 @@ class SimpleProcessManager
         {
             var p = Process.GetProcessById(id);
 
-            if (p.MainWindowHandle != IntPtr.Zero) // тут поверяем есть у процесса открыто главное окно то его можно закрыть вежливо
+            if (p.MainWindowHandle != IntPtr.Zero) 
             {
                 if (!p.CloseMainWindow())
                     p.Kill();
@@ -153,8 +151,7 @@ class SimpleProcessManager
         try
         {
             var time = DateTime.Now - p.StartTime;
-            long mem = p.WorkingSet64 / 1024 / 1024; //объем памяти в байтах(перевод байтах в мегабайты)
-
+            long mem = p.WorkingSet64 / 1024 / 1024; 
             Console.WriteLine($"ID: {p.Id}");
             Console.WriteLine($"Имя: {p.ProcessName}");
             Console.WriteLine($"Работает: {time}");
